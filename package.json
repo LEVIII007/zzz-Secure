@@ -5,8 +5,8 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "dev": "ts-node-dev test/test.ts",
-    "build": "tsc",
+    "dev": "node init && ts-node-dev test/test.ts",
+    "build": "node init && tsc",
     "test": "jest"
   },
   "author": "Shashank Tyagi",
@@ -55,4 +55,3 @@
     "pg": "^8.0.0"
   }
 }
-

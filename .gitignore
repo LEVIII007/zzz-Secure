@@ -55,7 +55,6 @@ jspm_packages/
 
 
 # dotenv environment variables file
-.env
 
 
 
@@ -77,10 +76,10 @@ public/
 
 
 # VS Code settings
-.vscode/
 
 # MacOS files
 .DS_Store
 
 # Windows files
 Thumbs.db
+config.bat
